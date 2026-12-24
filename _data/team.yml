@@ -29,6 +29,14 @@
   description: >
     Yuanchi is broadly interested in how various behaviors adapt to changing environments. She completed her PhD with Lingchong You at Duke University, where she studied the temporal dynamics of mobile genetic elements in microbial communities under changing environments, using ordinary differential equation models and experiments. She is currently investigating the emergence of new spatial configurations of chemotaxis phenotypes when populations encounter novel environments. Outside of the lab, Yuanchi enjoys photography, watching old movies, and learning about art and history.
 
+- name: Laine Banziger
+  role: "Postdoc"
+  when: "2025-"
+  image: Laine-Banziger.jpg
+  email: yh794@yale.edu
+  description: >
+    Laine is a Yale undergraduate studying Physics and Philosophy with a certificate in Statistics and Data Science. She is interested in bacterial group dynamics and chemotaxis wave formation in Escherichia coli. Before her interest in microbiology, Laine studied the connection between non-alcoholic fatty liver disease and citrin deficiency, as well as endocrinology and the mechanisms behind insulin resistance. Outside the lab, Laine enjoys playing tennis, hiking/being outdoors, traveling, and going on spontaneous outings with friends.
+
 - name: Michael Abbott
   role: "Postdoc"
   when: "2026-"
