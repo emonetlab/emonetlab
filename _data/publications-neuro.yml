@@ -4,7 +4,6 @@
   edition: '2026.07.13.738327 (2026)'
   date: '2026-07-20'
   doi: 10.64898/2026.07.13.738327
-  html: https://www.biorxiv.org/content/10.64898/2026.07.13.738327v1
   pdf: /assets/papers/2026/2026_Santana_etal_biorxiv.pdf
   preprint: https://www.biorxiv.org/content/10.64898/2026.07.13.738327v1
   extra: |-
@@ -18,6 +17,7 @@
   doi: 10.1073/pnas.2608896123
   pdf: /assets/papers/2026/2026_brudner-et-al-PNAS-fly-navigational-responses-exploit-plume.pdf
   html: https://www.pnas.org/doi/10.1073/pnas.2608896123
+  github: https://github.com/emonetlab/GradientMotionMultiplePlumes
   extra: |-
     \* contributed equally; \#corresponding authors
 
@@ -33,10 +33,13 @@
 
 - authors: 'Choi K*, Rosenbluth W*, Graf IR, Kadakia N#, Emonet T#'
   title: 'Bifurcation enhances temporal information encoding in the olfactory periphery'
-  journal: 'PRX Life 2 (2024)'
-  edition: '043011'
+  journal: 'PRX Life'
+  edition: '2, 043011 (2024)'
   date: '2024-11'
+  doi: 10.1103/PRXLife.2.043011
   html: https://journals.aps.org/prxlife/abstract/10.1103/PRXLife.2.043011
+  github: https://github.com/emonetlab/bifurcation-temporal-information
+  pdf: /assets/papers/2024/2024_ChoiRosenbluthPRXLife.pdf
   extra: |-
     \* contributed equally; # co-corresponding authors
 
@@ -46,7 +49,6 @@
   edition: '59:101082 (2023)'
   doi: 10.1016/j.cois.2023.101082
   date: '2023-10'
-  html: https://authors.elsevier.com/c/1hTg97tYJFnQVO
   pdf: /assets/papers/2023/2023_EmonetCurrOpInsSci.pdf
 
 - authors: 'Jayaram V*, Sehdev A*, Kadakia N, Brown EA, Emonet T'
@@ -62,13 +64,12 @@
   extra: |-
     \* contributed equally
 
-- authors: 'Kadakia N, Demir M, Michaelis BT, DeAngelis, BD, Reidenbach MA, Clark DA*, Emonet T*'
-  title: 'Odour motion sensing enhances complex plume navigation'
+- authors: 'Kadakia N, Demir M, Michaelis BT, DeAngelis BD, Reidenbach MA, Clark DA*, Emonet T*'
+  title: 'Odour motion sensing enhances navigation of complex plumes'
   journal: 'Nature'
-  edition: '611, pages 754–761 (2022)'
+  edition: '611, 754–761 (2022)'
   doi: 10.1038/s41586-022-05423-4
   date: '2022-11-09'
-  html: https://doi.org/10.1038/s41586-022-05423-4
   pdf: /assets/papers/past/kadakia_emonet_2022_paper.pdf
   suppinfo: /assets/papers/2022/2022_KadakiaNatureSuppInfo.pdf
   preprint: https://www.biorxiv.org/content/10.1101/2021.09.29.462473v3
@@ -86,9 +87,11 @@
   journal: 'eLife'
   edition: '9:e57524 (2020)'
   date: '2020-11-03'
+  doi: 10.7554/eLife.57524
   html: https://elifesciences.org/articles/57524
   pdf: /assets/papers/past/demir_emonet_2020_paper.pdf
   suppinfo: /assets/papers/past/2020_elife_demir_kadakia_figures_and_SI.pdf
+  github: https://github.com/emonetlab/fly-walk
   extra: |-
     \* contributed equally
     - [Olfactory Navigation: Tempo is the key by Celani, eLife](https://elifesciences.org/articles/63385)
@@ -101,10 +104,12 @@
   journal: 'eLife'
   edition: '11:e72415 (2022)'
   date: '2022-01-24'
+  doi: 10.7554/eLife.72415
   html: https://elifesciences.org/articles/72415
   pdf: /assets/papers/2022/2022_JayaramELife.pdf
+  github: https://github.com/emonetlab/plume-temporal-navigation
   extra: |-
-    \* contributed equall
+    \* contributed equally
 
 - authors: 'Gorur-Shandilya S*, Demir M*, Long J, Clark DA1, Emonet T1'
   title: 'Olfactory receptor neurons use gain control and complementary kinetics to encode intermittent odorant stimuli'
@@ -119,66 +124,78 @@
 
 - authors: 'Emonet T & Vergassola M'
   title: 'Olfactory cues and memories in animal navigation'
-  journal: 'Nature Review Physics'
+  journal: 'Nature Reviews Physics'
   edition: '6, 215–216 (2024)'
   date: '2024'
   doi: 10.1038/s42254-024-00710-7
   html: https://www.nature.com/articles/s42254-024-00710-7
+  pdf: /assets/papers/2024/2024_EmonetVergassolaNatRevPhys.pdf
 
 - authors: 'Brudner S, Emonet T'
   title: 'Navigation: Where is that smell coming from?'
   journal: 'eLife'
   edition: '11:e82635 (2022)'
   date: '2022'
+  doi: 10.7554/eLife.82635
   html: https://elifesciences.org/articles/82635
+  pdf: /assets/papers/2022/2022_BrudnerEmonetELife.pdf
 
 - authors: 'Kadakia N & Emonet T'
   title: 'Front-end Weber-Fechner gain control enhances the fidelity of combinatorial odor coding'
   journal: 'eLife'
-  edition: '8: e45293 (2019)'
+  edition: '8:e45293 (2019)'
   date: '2019'
+  doi: 10.7554/eLife.45293
   html: https://elifesciences.org/articles/45293
   pdf: /assets/papers/past/kadakia_emonet_2019_paper.pdf
+  github: https://github.com/emonetlab/ORN-WL-gain-control
 
 - authors: 'Gorur-Shandilya S, Martelli C, Demir M, Emonet T'
   title: 'Controlling and measuring dynamic odorant stimuli in the laboratory'
   journal: 'Journal of Experimental Biology'
   edition: '222: jeb207787 (2019)'
   date: '2019'
+  doi: 10.1242/jeb.207787
   html: https://journals.biologists.com/jeb/article/222/23/jeb207787/223562/Controlling-and-measuring-dynamic-odorant-stimuli
   pdf: /assets/papers/past/gorurshandilya_emonet_2019_paper.pdf
+  github: https://github.com/emonetlab/controlling-dynamic-stimuli
 
 - authors: 'Raccuglia D, McCurdy LY, Demir M, Gorur-Shandilya S, Kunst M, Emonet T, Nitabach MN'
   title: 'Presynaptic GABA receptors mediate temporal contrast enhancement in Drosophila olfactory sensory neurons and modulate odor-driven behavioral kinetics'
   journal: 'eNeuro'
-  edition: '(2016)'
+  edition: '3(4):ENEURO.0080-16.2016 (2016)'
   date: '2016'
   doi: 10.1523/ENEURO.0080-16.2016
-  html: http://eneuro.org/content/early/2016/07/25/ENEURO.0080-16.2016
+  html: https://www.eneuro.org/content/3/4/ENEURO.0080-16.2016
+  pdf: /assets/papers/past/raccuglia_nitabach_2016_paper.pdf
 
 - authors: 'Mathew D, Martelli C, Kelley-Swift E, Brusalis C, Gershow M, Samuel AD, Emonet T, Carlson JR'
   title: 'Functional diversity among sensory receptors in a Drosophila olfactory circuit'
-  journal: 'Proceedings of the National Academy of Sciences'
-  edition: '110(23):E2134-43 (2013)'
+  journal: 'PNAS'
+  edition: '110(23):E2134–E2143 (2013)'
   date: '2013'
+  doi: 10.1073/pnas.1306976110
   pdf: /assets/papers/past/mathew_carlson_2013_paper.pdf
   suppinfo: /assets/papers/past/2013_dennis-supp1.pdf
-  github: /assets/papers/past/2013_dennis_supp2.xlsx
   html: http://www.pnas.org/content/110/23/E2134.short
+  extra: |-
+    - [Supp. Dataset S2 (xlsx)](/assets/papers/past/2013_dennis_supp2.xlsx)
 
-- authors: 'Martelli C, Carlson J, and Emonet T'
+- authors: 'Martelli C, Carlson J, Emonet T'
   title: 'Intensity invariant dynamics and odor-specific latencies in olfactory receptor neuron response'
   journal: 'Journal of Neuroscience'
-  edition: '33(15):6285-6297 (2013)'
+  edition: '33(15):6285–6297 (2013)'
   date: '2013'
+  doi: 10.1523/JNEUROSCI.0426-12.2013
   pdf: /assets/papers/past/martelli_and_2013_paper.pdf
   html: http://www.jneurosci.org/content/33/15/6285.short
 
 - authors: 'Su CY, Martelli C, Emonet T, Carlson JR'
-  title: 'Temporal coding of odor mixtures in an olfactory receptor neuron.,'
-  journal: 'Proceedings of the National Academy of Sciences'
-  edition: '108(12):5075-80 (2011)'
+  title: 'Temporal coding of odor mixtures in an olfactory receptor neuron'
+  journal: 'PNAS'
+  edition: '108(12):5075–5080 (2011)'
   date: '2011'
+  doi: 10.1073/pnas.1100369108
   pdf: /assets/papers/past/su_carlson_2011_paper.pdf
   html: http://www.pnas.org/content/108/12/5075
   suppinfo: /assets/papers/past/2011_pnas_olfaction_supp.pdf
